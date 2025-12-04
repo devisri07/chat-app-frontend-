@@ -1,0 +1,17 @@
+# Node dependencies
+node_modules/
+
+# Production build
+dist/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Local env files
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
