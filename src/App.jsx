@@ -13,7 +13,7 @@ export default function App() {
 
   useEffect(()=>{
     // Restore user and token from localStorage on mount
-    const stored = localStorage.getItem('user')
+    const stored = localStorage.getItem('user') 
     const token = localStorage.getItem('accessToken')
     if(stored && token){
       try{

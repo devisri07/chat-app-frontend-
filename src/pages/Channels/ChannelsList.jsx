@@ -183,7 +183,7 @@ export default function ChannelsList({ user, onSignOut }){
                 </button>
               </div>
             ))
-          )}}
+          )}
         </div>
 
         <form onSubmit={handleCreateChannel} className="create-channel-form">
